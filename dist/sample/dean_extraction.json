@@ -1,0 +1,380 @@
+{
+ "project": {
+  "address": "915 Dean Street",
+  "city_state_zip": "Brooklyn, NY",
+  "num_buildings": 1,
+  "cellar_levels": 1
+ },
+ "lot": {
+  "width_ft": 104,
+  "depth_ft": 110
+ },
+ "zoning": {
+  "above_grade_zfa_sf": 57200,
+  "bonus_floor_area_sf": 9000,
+  "commercial_zfa_sf": 11440,
+  "cellar_floor_area_sf": 6000
+ },
+ "building": {
+  "residential_full_floors": 7,
+  "residential_setback_floors": 2,
+  "typical_residential_floor_gross_sf": 6300,
+  "setback_floor_gross_sf": 4582,
+  "amenity_floors": 1,
+  "amenity_gross_sf": 4611
+ },
+ "commercial": {
+  "rentable_sf": 8475,
+  "num_tenants": 1,
+  "floors": 1
+ },
+ "cellar": {
+  "rentable_service_sf": 3887,
+  "storage_units": 50,
+  "storage_total_sf": 827
+ },
+ "units": [
+  {
+   "floor": 3,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 4,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 5,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 6,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 6,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 252,
+   "affordable": false
+  },
+  {
+   "floor": 7,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 7,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 252,
+   "affordable": false
+  },
+  {
+   "floor": 8,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 8,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 252,
+   "affordable": false
+  },
+  {
+   "floor": 9,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 9,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 252,
+   "affordable": false
+  },
+  {
+   "floor": 10,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 247,
+   "affordable": false
+  },
+  {
+   "floor": 10,
+   "type": "studio",
+   "count": 1,
+   "net_sf": 252,
+   "affordable": false
+  },
+  {
+   "floor": 3,
+   "type": "1br",
+   "count": 4,
+   "net_sf": 491,
+   "affordable": false
+  },
+  {
+   "floor": 4,
+   "type": "1br",
+   "count": 4,
+   "net_sf": 491,
+   "affordable": false
+  },
+  {
+   "floor": 5,
+   "type": "1br",
+   "count": 4,
+   "net_sf": 491,
+   "affordable": false
+  },
+  {
+   "floor": 6,
+   "type": "1br",
+   "count": 4,
+   "net_sf": 491,
+   "affordable": false
+  },
+  {
+   "floor": 7,
+   "type": "1br",
+   "count": 4,
+   "net_sf": 491,
+   "affordable": false
+  },
+  {
+   "floor": 8,
+   "type": "1br",
+   "count": 4,
+   "net_sf": 491,
+   "affordable": false
+  },
+  {
+   "floor": 9,
+   "type": "1br",
+   "count": 4,
+   "net_sf": 491,
+   "affordable": false
+  },
+  {
+   "floor": 10,
+   "type": "1br",
+   "count": 2,
+   "net_sf": 456,
+   "affordable": false
+  },
+  {
+   "floor": 3,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 3,
+   "type": "2br",
+   "count": 2,
+   "net_sf": 634,
+   "affordable": false
+  },
+  {
+   "floor": 4,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 4,
+   "type": "2br",
+   "count": 2,
+   "net_sf": 634,
+   "affordable": false
+  },
+  {
+   "floor": 5,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 5,
+   "type": "2br",
+   "count": 2,
+   "net_sf": 634,
+   "affordable": false
+  },
+  {
+   "floor": 6,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 6,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 528,
+   "affordable": false
+  },
+  {
+   "floor": 6,
+   "type": "2br",
+   "count": 2,
+   "net_sf": 634,
+   "affordable": false
+  },
+  {
+   "floor": 7,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 7,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 528,
+   "affordable": false
+  },
+  {
+   "floor": 7,
+   "type": "2br",
+   "count": 2,
+   "net_sf": 634,
+   "affordable": false
+  },
+  {
+   "floor": 8,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 8,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 528,
+   "affordable": false
+  },
+  {
+   "floor": 8,
+   "type": "2br",
+   "count": 2,
+   "net_sf": 634,
+   "affordable": false
+  },
+  {
+   "floor": 9,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 9,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 528,
+   "affordable": false
+  },
+  {
+   "floor": 9,
+   "type": "2br",
+   "count": 2,
+   "net_sf": 634,
+   "affordable": false
+  },
+  {
+   "floor": 10,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 524,
+   "affordable": false
+  },
+  {
+   "floor": 10,
+   "type": "2br",
+   "count": 1,
+   "net_sf": 528,
+   "affordable": false
+  },
+  {
+   "floor": 3,
+   "type": "3br",
+   "count": 1,
+   "net_sf": 898,
+   "affordable": false
+  },
+  {
+   "floor": 4,
+   "type": "3br",
+   "count": 1,
+   "net_sf": 898,
+   "affordable": false
+  },
+  {
+   "floor": 5,
+   "type": "3br",
+   "count": 1,
+   "net_sf": 898,
+   "affordable": false
+  },
+  {
+   "floor": 10,
+   "type": "3br",
+   "count": 2,
+   "net_sf": 761,
+   "affordable": false
+  }
+ ],
+ "affordable_units": [
+  {
+   "type": "2br",
+   "count": 4,
+   "ami_percent": 40
+  },
+  {
+   "type": "2br",
+   "count": 2,
+   "ami_percent": 60
+  },
+  {
+   "type": "2br",
+   "count": 2,
+   "ami_percent": 80
+  },
+  {
+   "type": "1br",
+   "count": 2,
+   "ami_percent": 40
+  },
+  {
+   "type": "1br",
+   "count": 4,
+   "ami_percent": 60
+  }
+ ]
+}

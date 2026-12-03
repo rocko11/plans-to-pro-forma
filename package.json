@@ -1,0 +1,8 @@
+{
+  "name": "plans-to-pro-forma",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "echo prebuilt" },
+  "dependencies": { "@netlify/blobs": "^11.1.6", "@netlify/functions": "^6.0.3" }
+}
